@@ -592,7 +592,7 @@
   const supabaseUrl = 'https://opffnemsmcckrjrgksz.supabase.co';
   const supabaseAnonKey = 'sb_publishable_sf3h04OgPkGU8BqZYRp7GQ_NTDQRYv2';
   
-  const supabase = supabase.createClient(supabaseUrl, supabaseAnonKey);
+  supabase = supabase.createClient(supabaseUrl, supabaseAnonKey);
   
   console.log("Supabase inicializado com sucesso!");
 </script>
